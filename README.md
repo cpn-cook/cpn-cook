@@ -19,11 +19,17 @@
 		<br>
     <tr>
       <td>
-hi decorating comes later cause im lazy 
+hi decorating comes 
+		  <br>
+		  later cause im lazy 
 <br>
-		  but im Seth/shrimp and im now **fifteen** all my 
+		  but im Seth/shrimp and 
+		  <br>
+		  im now **fifteen** all my 
 		 <br>
-		  links say im 14 yeahhhh #happybirthday to me im 
+		  links say im 14 yeahhhh 
+		  <br>
+		  #happybirthday to me im 
 		<br>
 		  now 15 ⁭　<br>⠀
 		  <div align="center">
