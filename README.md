@@ -27,6 +27,7 @@
                    ‎ ‎    $$\mathit{{\color{#4fa892}ᥣ}{\color{#49a590}і}{\color{#3da08e}k}{\color{#319a8c}ᥱ}\space{\color{#129388}һ}{\color{#078e86}ᥲ}{\color{#088d85}r}{\color{#0a8c85}᥎}{\color{#0a8b84}ᥱ}{\color{#108481}ᥡ}}$$ <br>
 	 ‎ ‎  ‎ ‎ ‎ ‎  ‎ $$\mathit{{\color{#2a988b}‎ᥲ}{\color{#129288}ᥒ}{\color{#078f86}ძ}\space{\color{#088d85}᥆}{\color{#088d85}ᥒ}{\color{#0c8a83}ᥴ}{\color{#0f807f}ᥱ}\space{\color{#06767a}ᥡ}{\color{#0b6873}᥆}{\color{#0c606f}ᥙ}{\color{#035268}᥎}{\color{#034e66}ᥱ}\space{\color{#083f5f}m}{\color{#073b5d}ᥱ}{\color{#073a5c}𝗍}\space{\color{#06385b}һ}{\color{#05355a}і}{\color{#022e58}m}}$$ <br>
       ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎     $$\mathit{{\color{#078f86}і}{\color{#078e86}m}\space{\color{#0c8a83}s}{\color{#108481}ᥙ}{\color{#0f8180}r}{\color{#0c7c7d}ᥱ}\space{\color{#0b6873}ᥡ}{\color{#0a5a6c}᥆}{\color{#06566a}ᥙ}{\color{#034e66}ᥣ}{\color{#064a64}ᥣ}\space{\color{#083f5f}ᥲ}{\color{#073b5c}g}{\color{#073a5c}r}{\color{#06395b}ᥱ}{\color{#06385b}ᥱ}\space{\color{#042a56}❞}}$$ ⁭　<br>⠀
+		  <img src="https://file.garden/aRFuGuYckXJcv1VF/3caf43b52458c11da321431b4ecd6f8b-4.png" witdh="50" height="50">
   </td>
     </tr>
   </table
