@@ -31,9 +31,13 @@ hi decorating comes
 		  <br>
 		  #happybirthday to me im 
 		<br>
-		  now 15 ⁭　<br>⠀
+		  now 15 ⁭　<br>
+		      <tr>
+      <td>⠀
 		  <div align="center">
 		  <img src="https://file.garden/aRFuGuYckXJcv1VF/3caf43b52458c11da321431b4ecd6f8b-4.png" witdh="50" height="50">
+			      <tr>
+      <td>
   </td>
     </tr>
   </table
