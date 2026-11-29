@@ -32,12 +32,10 @@ hi decorating comes
 		  #happybirthday to me im 
 		<br>
 		  now 15 ⁭　<br>
+		  <div align="center"><table>
 		      <tr>
-      <td>⠀
-		  <div align="center">
-		  <img src="https://file.garden/aRFuGuYckXJcv1VF/3caf43b52458c11da321431b4ecd6f8b-4.png" witdh="50" height="50">
-			      <tr>
       <td>
+		  <img src="https://file.garden/aRFuGuYckXJcv1VF/3caf43b52458c11da321431b4ecd6f8b-4.png" witdh="50" height="50">
   </td>
     </tr>
   </table
