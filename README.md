@@ -1,6 +1,6 @@
 &nbsp;<div align="center">
 <img src="https://file.garden/aRFuGuYckXJcv1VF/black-gray-121-2.png" width="20" hieght="10">
- ![](https://komarev.com/ghpvc/?username=cpn-cook&=true&color=dd634b&style=plastic&label=.+.+.++　+(¬`‸´¬)+　　TOONS+　++　　) <img src="https://file.garden/aRFuGuYckXJcv1VF/green-010-2-2.gif" width="20" hieght="10">  <img alt="GitHub followers" src="https://img.shields.io/github/followers/cpn-cook?style=plastic&label=.%E3%80%80%E3%80%80BRICKS%E3%80%80%E3%80%80THROWN%E3%80%80%E3%80%80%E3%80%80!&color=dc3232&labelColor=454545" > <img src="https://file.garden/aRFuGuYckXJcv1VF/Mobile%20-%20Pocket%20Mortys%20-%20Mortys%20-%20%23144%20Jerry%20Morty.png" witdh="30" height="30">
+ ![](https://komarev.com/ghpvc/?username=cpn-cook&=true&color=dd634b&style=plastic&label=.+.+.++　+(¬`‸´¬)+　　TOONS+　++　　) <img src="https://file.garden/aRFuGuYckXJcv1VF/green-010-2-2.gif" width="20" hieght="10">  <img alt="GitHub followers" src="https://img.shields.io/github/followers/cpn-cook?style=plastic&label=.%E3%80%80%E3%80%80BRICKS%E3%80%80%E3%80%80THROWN%E3%80%80%E3%80%80%E3%80%80!&color=dc3232&labelColor=454545" > <img src="https://file.garden/aRFuGuYckXJcv1VF/black-gray-007-2-2.gif" width="20" hieght="10">
 &nbsp;<div align="center">
 <img src="https://file.garden/aRFuGuYckXJcv1VF/Screenshot%202026-08-26%20at%207.40.41%E2%80%AFAM.png" witdh="20" height="20">
  <p align="center">
