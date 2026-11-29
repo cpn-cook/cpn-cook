@@ -19,7 +19,13 @@
 		<br>
     <tr>
       <td>
-hi decorating comes later cause im lazy but im Seth/shrimp and im now **fifteen** all my links say im 14 yeahhhh #happybirthday to me im now 15 ⁭　<br>⠀
+hi decorating comes later cause im lazy 
+<br>
+		  but im Seth/shrimp and im now **fifteen** all my 
+		 <br>
+		  links say im 14 yeahhhh #happybirthday to me im 
+		<br>
+		  now 15 ⁭　<br>⠀
 		  <div align="center">
 		  <img src="https://file.garden/aRFuGuYckXJcv1VF/3caf43b52458c11da321431b4ecd6f8b-4.png" witdh="50" height="50">
   </td>
