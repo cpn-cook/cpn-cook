@@ -35,8 +35,7 @@ hi decorating comes
 		  <div align="center"><table>
 		      <tr>
       <td>
-		  <img src="https://file.garden/aRFuGuYckXJcv1VF/3caf43b52458c11da321431b4ecd6f8b-4.png" witdh="50" height="50">
-  </td>
+		  <img src="https://file.garden/aRFuGuYckXJcv1VF/3caf43b52458c11da321431b4ecd6f8b-4.png" witdh="50" height="50"> </td>
     </tr>
   </table
 
