@@ -8,3 +8,7 @@ do not involve me in drama that I am not apart of/ any bs that goes on near spaw
 im really into dandys world right now, so thats where I sit mostly. You can catch me at the jjk area/ along the pain pathway with my party though
 
 all my links say that im 14, but im actually 15 and too fat to update them
+
+I do followbacks on this account, if I end up following someone problematic, you can lmk on my ata
+
+I say this on like every platform but doubles/yumes of my kins can freely int LMFAO Idgaff
