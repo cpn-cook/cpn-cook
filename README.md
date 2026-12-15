@@ -46,4 +46,5 @@ hi decorating comes
 
 <img src="https://file.garden/aRFuGuYckXJcv1VF/ezgif-41a94fbd73a5eea9-4.gif" width="300" hieght="300">
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qcwlth6q4onen5dhyzn34dau5m&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=true&bar_color=53b14f&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
+<br>
+<sub> im gonna say this now, but do not involve me in drama that I am not apart of/ any bs that goes on near spawn. I sit there because of the dw area and the dw area only. <sub>
