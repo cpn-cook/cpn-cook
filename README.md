@@ -3,3 +3,6 @@
 <sub> remaking this
 
 do not involve me in drama that I am not apart of/ any bs that goes on near spawn. I sit there because of the dw area and the dw area only. <sub>
+
+
+im really into dandys world right now, so thats where I sit mostly. You can catch me at the jjk area/ along the pain pathway with my party though
