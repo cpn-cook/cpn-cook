@@ -12,3 +12,6 @@ all my links say that im 14, but im actually 15 and too fat to update them
 I do followbacks on this account, if I end up following someone problematic, you can lmk on my ata
 
 I say this on like every platform but doubles/yumes of my kins can freely int LMFAO Idgaff
+
+<br>
+my tree being painted/ata signs are encourage omg please I love getting them both signed
