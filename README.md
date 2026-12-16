@@ -1,6 +1,6 @@
 &nbsp;<div align="center">
 
- ![](https://komarev.com/ghpvc/?username=cpn-cook&=true&color=000000&style=plastic&label=hi)
+ ![](https://komarev.com/ghpvc/?username=cpn-cook&=true&color=000000&style=plastic&label=mortys)
 <br>
 <sub> remaking this
 
